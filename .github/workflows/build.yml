@@ -14,6 +14,7 @@ concurrency:
 jobs:
   windows-clangcl:
     name: ${{ matrix.buildtype }} Windows clang-cl x64
+    timeout-minutes: 120
     runs-on: windows-2022
     strategy:
       fail-fast: false
@@ -64,6 +65,7 @@ jobs:
 
   linux-gcc:
     name: ${{ matrix.buildtype }} Linux gcc x64
+    timeout-minutes: 120
     runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
@@ -108,6 +110,7 @@ jobs:
 
   macos-clang:
     name: ${{ matrix.buildtype }} macOS clang ${{ matrix.arch }}
+    timeout-minutes: 120
     runs-on: ${{ matrix.runner }}
     strategy:
       fail-fast: false
