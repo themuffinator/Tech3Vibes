@@ -113,16 +113,16 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - runner: macos-13
+          - runner: macos-15-intel
             arch: x86_64
             buildtype: debug
-          - runner: macos-13
+          - runner: macos-15-intel
             arch: x86_64
             buildtype: release
-          - runner: macos-14
+          - runner: macos-15
             arch: aarch64
             buildtype: debug
-          - runner: macos-14
+          - runner: macos-15
             arch: aarch64
             buildtype: release
 
